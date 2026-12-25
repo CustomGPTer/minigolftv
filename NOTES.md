@@ -1,12 +1,9 @@
-Mini Golf TV 1.0.0: mini golf on your TV, with everyone's phone as the putter.
+Mini Golf TV 1.1.0: play holes you've built yourself, in eight languages.
 
-- **Your phone is the putter.** Point it at the join code, drag to aim, pull back and let go. Nothing to install on the phone. The TV remote and game controllers work too.
-- **36 holes in four worlds,** with windmills, ramps, moving gates, ice and water. Each has a normal cup and a harder Pro cup, and a ball going too fast skips over it.
-- **Up to eight people putting at the same time,** or one at a time if you'd rather, with computer players at four levels.
-- **Six ways to play.** Classic, party with pranks, teams, knockout, a solo tour with 108 stars, and a new hole every day.
-- **32 balls, trails, putters and flags to win** by playing, and a ghost of your best go to race.
-- **Carry on later.** Leave a round half way and pick it up another day.
+- **My holes.** Play holes built with the course maker in Mini Golf for phones. Send one from a phone on the same Wi-Fi, or paste its link in any phone's browser, and the TV keeps it.
+- **Rounds of your own.** Put up to 18 of those holes together and play them as classic, party or teams.
+- **Eight languages.** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. The TV follows its own language, or choose one in Settings, and each phone shows its controls in its own.
+- iPhones used as putters stay awake during a game.
+- Sharper icons on TVs with Android 8.
 
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/minigolftv/
+Your players, results and rewards are kept.
