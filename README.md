@@ -8,11 +8,11 @@
 
 <p align="center"><img src="screens/minigolftv-1.webp" width="380" alt="Four people putting at once on the Old Mill"> <img src="screens/minigolftv-2.webp" width="380" alt="Mini Golf TV home screen with the join code"></p>
 <p align="center"><img src="screens/minigolftv-3.webp" width="380" alt="A party on Seaside Pier, with pranks in play"> <img src="screens/minigolftv-4.webp" width="380" alt="Phones as the putter, playing a prank and choosing a putter"></p>
+<p align="center"><img src="screens/minigolftv-5.webp" width="380" alt="Holes built on a phone, kept on the TV"> <img src="screens/minigolftv-6.webp" width="380" alt="A round made of your own holes"></p>
 
 ## About Mini Golf TV
 
-Mini Golf TV puts a miniature golf course on your Android TV and makes everyone's phone their putter: drag to aim, pull back and let go. Up to eight people putt at the same time over 36 holes in four worlds, with windmills, ramps, moving gates and water. There's party mode with pranks, teams, knockout, a solo tour with 108 stars, a new hole of the day every day and computer players at four levels. No app to install, iPhones too. It works with the TV remote and game controllers as well, with no adverts, no account and nothing to buy.
-
+Mini Golf TV puts a miniature golf course on your Android TV and makes everyone's phone their putter: drag to aim, pull back and let go. Up to eight people putt at the same time over 36 holes in four worlds, with windmills, ramps, moving gates and water. There's party mode with pranks, teams, knockout, a solo tour with 108 stars, a new hole of the day every day and computer players at four levels. No app to install, iPhones too. It works with the TV remote and game controllers as well, with no adverts, no account and nothing to buy. Play holes you've built yourself in Mini Golf for phones, too.
 
 ### The course on the TV, the putter in your hand
 
@@ -28,6 +28,13 @@ Mini Golf TV puts a miniature golf course on your Android TV and makes everyone'
 - **Frost Peak:** Ice, penguins and snow that takes the pace off.
 - **Clockwork Works:** Gates, lifts, belts and pistons that keep perfect time.
 - **Pro cups:** Every hole has a second, harder place for the cup, opened with stars from the solo tour.
+
+### Holes you have built yourself
+
+- **Sent from a phone:** Build a hole with a finger in [Mini Golf](https://torusapps.com/minigolf/) for phones, press Show it on the TV and type the four letters on the screen. It comes up ready to play.
+- **Everyone joins in:** It's a full 3D hole like all the others, and up to eight of you can play it with your phones as putters.
+- **A round of your own:** Put up to 18 of them together and play them as classic, party or teams.
+- **Kept for next time:** The TV keeps the holes it's sent under My holes. A link from a friend can be pasted in from any phone's browser too.
 
 ### Six ways to play
 
@@ -57,6 +64,7 @@ Mini Golf TV puts a miniature golf course on your Android TV and makes everyone'
 - **Detail that adjusts itself:** The picture is drawn in 3D as you play, and the app turns the detail down by itself if a TV can't keep up. You can also choose it in Settings.
 - **Timing that's fair:** TVs show their picture a moment late. A setting allows for yours, so a well-timed putt through the windmill counts.
 - **Easier to see:** Every ball has its own colour and its own marking, and Less movement calms the camera.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. The TV follows its own language or the one you choose in Settings, and each phone shows its controls in its own.
 
 ## Download the Mini Golf TV APK
 
