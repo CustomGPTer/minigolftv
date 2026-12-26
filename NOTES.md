@@ -1,11 +1,10 @@
-Mini Golf TV 1.1.1: a repair release after a full check of the game.
+Mini Golf TV 1.1.2: a second repair release, after another full check of the game.
 
-- **Players' own holes.** Pipes can no longer freeze or close the game, however they're laid out, and a ball holed with the seventh and last stroke now counts.
-- **Fair results.** Nothing is counted twice on a phone that comes back after Mini Golf TV has been closed.
-- **Fair games.** Teams, party and knockout start only with players whose phones are in touch.
-- **Today's hole.** It changes at midnight even if Mini Golf TV is left open, and counts on phones if you finish just after midnight.
-- Changing Detail no longer uses up the TV's graphics memory.
-- Sending a hole with the wrong room letters always says so.
-- The music comes back after another app has had the sound.
+- **Pipes.** A pipe with its way out just short of its own way in no longer freezes the game.
+- **Older phones.** In their browser they show the ball and the whole course again, and their pictures and TV remote are the right size.
+- **Balls that bump.** The putt shown again is always the one that went in, at the right moment. A quick second putt is no longer ignored when a picture delay is set, and after a knock your next aim with the remote starts towards the cup again.
+- **My holes.** The sign of a hole that a player has made shows a star, and Back says where it goes.
+- **Languages.** Players keep their names as typed, and the Players page tells the time in the language you've chosen.
+- A damaged save can no longer stop Mini Golf TV from opening.
 
 Your players, results, holes and rewards are kept.
