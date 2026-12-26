@@ -1,10 +1,8 @@
-Mini Golf TV 1.1.2: a second repair release, after another full check of the game.
+Mini Golf TV 1.1.3: the remote always answers, even on a very slow TV.
 
-- **Pipes.** A pipe with its way out just short of its own way in no longer freezes the game.
-- **Older phones.** In their browser they show the ball and the whole course again, and their pictures and TV remote are the right size.
-- **Balls that bump.** The putt shown again is always the one that went in, at the right moment. A quick second putt is no longer ignored when a picture delay is set, and after a knock your next aim with the remote starts towards the cup again.
-- **My holes.** The sign of a hole that a player has made shows a star, and Back says where it goes.
-- **Languages.** Players keep their names as typed, and the Players page tells the time in the language you've chosen.
-- A damaged save can no longer stop Mini Golf TV from opening.
+- On a slow TV, Mini Golf TV could stop answering the remote for several seconds while it opened, and Android could then close it. That's fixed: the course behind the menus now waits for the TV to catch up.
+- Nothing looks or plays any differently.
 
 Your players, results, holes and rewards are kept.
+
+More: https://torusapps.com/minigolftv/
